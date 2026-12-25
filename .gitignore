@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+screening_history.json
+balance.png
+heatmap.png
+confusion.png
+importance.png
+stability.png
+.DS_Store
