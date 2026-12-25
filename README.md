@@ -18,7 +18,7 @@ GitHub: [@ehtishamazing](https://github.com/ehtishamazing)
 
 ## Contributor acknowledgement
 
-This was a group Machine Learning project by **Ehtisham Ul Haq** and **Muhammad Owais Arshad**. Muhammad Owais Arshad is acknowledged as a project contributor and co-author.
+This was a group Machine Learning project by **Ehtisham Ul Haq** and **[Muhammad Owais Arshad](https://github.com/OwaisTanoli71)**. Muhammad Owais Arshad is acknowledged as a project contributor and co-author.
 
 ## What it does
 
